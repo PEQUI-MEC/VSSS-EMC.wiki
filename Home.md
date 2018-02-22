@@ -5,6 +5,8 @@
 
     `sudo apt-get install libv4l-dev libv4lconvert0 libgtkmm-3.0-dev`
 
+    `sh libxbee_install.sh`
+
 1. Instalar o OpenCV (3.0 ou superior): 
 
     [Instruções aqui](http://docs.opencv.org/trunk/d7/d9f/tutorial_linux_install.html)
