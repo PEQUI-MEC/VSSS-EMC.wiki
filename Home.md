@@ -1,20 +1,12 @@
-# Como rodar nosso código
-1. Instalar dependências:
+# How to run our code
+1. Install Dependencies:
 
-    `sudo apt-get install libboost-all-dev`
+    `./install_dependencies.sh`
 
-    `sudo apt-get install libv4l-dev libv4lconvert0 libgtkmm-3.0-dev`
-
-    `sh libxbee_install.sh`
-
-1. Instalar o OpenCV (3.0 ou superior): 
-
-    [Instruções aqui](http://docs.opencv.org/trunk/d7/d9f/tutorial_linux_install.html)
-
-1. Rodar o script buildVSSS.sh para dar build:
+1. Build:
 
     `./buildVSSS.sh`
 
-1. Rodar o script runVSSS.sh para iniciar o programa:
+1. Run:
 
     `./runVSSS.sh`
