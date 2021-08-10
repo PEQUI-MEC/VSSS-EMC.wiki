@@ -2,6 +2,9 @@
 1. Install Dependencies:
 
     `./install_dependencies.sh`
+    or
+    `sudo sh ./install_dependencies.sh`
+
 
 1. Build:
 
